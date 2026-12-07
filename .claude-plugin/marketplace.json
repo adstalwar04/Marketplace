@@ -1,0 +1,15 @@
+{
+  "name": "aman-marketplace",
+  "owner": {
+    "name": "Aman Talwar"
+  },
+  "plugins": [
+    {
+      "name": "cost-saver",
+      "source": "./plugins/cost-saver",
+      "description": "Hooks, cheap-model subagents and habits that cut token spend.",
+      "version": "1.0.0",
+      "author": { "name": "Aman Talwar" }
+    }
+  ]
+}
